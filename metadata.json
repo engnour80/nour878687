@@ -1,0 +1,7 @@
+{
+  "name": "معرض عدسة السلام",
+  "description": "معرض صور طلابي للتوعية بمخاطر التطرف العنيف وتأثيره على المجتمع.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
